@@ -36,8 +36,18 @@ AI Engineer Assignment/
 
 ### Installation Steps
 
+#### Step 0: Clone the Repository
+Open your terminal and run the following commands to clone the project and enter the directory:
+```bash
+git clone https://github.com/PandeyShalini/AI-Engineer-Assignment-For-Appening-Infotech.git
+cd AI-Engineer-Assignment-For-Appening-Infotech
+```
+
 #### Step A: Configure Environment Variables
-1. Navigate to the `backend/` directory.
+1. Navigate to the `backend/` directory:
+   ```bash
+   cd backend
+   ```
 2. Create a file named `.env` and configure your API keys:
    ```env
    GEMINI_API_KEY=your_gemini_api_key
@@ -46,7 +56,10 @@ AI Engineer Assignment/
    ```
 
 #### Step B: Set Up the Backend
-1. Open a terminal in the `backend/` directory.
+1. Open a terminal and navigate to the `backend/` directory:
+   ```bash
+   cd backend
+   ```
 2. Create and activate a Python virtual environment:
    ```bash
    python -m venv .venv
@@ -71,7 +84,10 @@ AI Engineer Assignment/
    *(The server will start at `http://127.0.0.1:8000`)*
 
 #### Step C: Set Up the Frontend
-1. Open a new terminal in the `frontend/` directory.
+1. Open a new terminal and navigate to the `frontend/` directory:
+   ```bash
+   cd frontend
+   ```
 2. Install the Node packages:
    ```bash
    npm install
