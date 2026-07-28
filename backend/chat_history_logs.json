@@ -1,0 +1,8 @@
+[
+    {
+        "timestamp": "2026-07-28 23:22:52",
+        "question": "What is the role of memory in AI agents?",
+        "answer": "An agent needs long-term memory (LTM) to store past interactions and successful methods for completing tasks. LTM helps reduce the amount of computing an agent must perform for new tasks by referencing past plans and actions. Memory also allows an agent to store human demonstrations, which can speed up its progress without needing a rigorous planning and reasoning loop. Additionally, an agent has short-term memory (STM), which represents its current context, including prompts and information within its context length. The use of memory and learning from interactions enables continuous improvement, leading to more effective and adaptive decision-making.",
+        "confidence_score": 0.752
+    }
+]
